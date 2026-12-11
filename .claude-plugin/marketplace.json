@@ -65,6 +65,24 @@
       ]
     },
     {
+      "name": "signet",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/equanimitech/signet.git",
+        "path": "plugin",
+        "ref": "main"
+      },
+      "description": "Human attestation for decisions. Publish decisions, hand sign links to signers, stamp documents before sending. Sealing is a passkey ceremony in the browser; no agent can sign.",
+      "category": "productivity",
+      "keywords": [
+        "attestation",
+        "signing",
+        "decisions",
+        "passkey",
+        "equanimitech"
+      ]
+    },
+    {
       "name": "murmur",
       "source": {
         "source": "github",
